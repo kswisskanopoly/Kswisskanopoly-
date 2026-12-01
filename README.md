@@ -89,6 +89,24 @@ Participated in the Transforming Nigerian Youths Program.
 
 Interested in business development, financial planning, and practical solutions for Nigerian businesses, including packaging and agricultural ventures.
 
+
+## GitHub Repository Activity
+
+The sections below are reserved for verified project publications. They will be updated as projects are formally released, deployed, or packaged.
+
+### Releases
+- **Status:** No formal software releases published yet.
+- Future releases will include version notes, project changes, and relevant documentation.
+
+### Deployments
+- **Status:** No live application deployment is currently listed.
+- Live project links will be added here when an application or website is deployed.
+
+### Packages
+- **Status:** No software packages are currently documented in this portfolio.
+- Package links and installation instructions will be added if and when packages are published.
+
+
 ## Contact
 
 - **Email:** [yahayaabdullah35@gmail.com](mailto:yahayaabdullah35@gmail.com)
